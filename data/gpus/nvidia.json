@@ -1,5 +1,684 @@
 [
   {
+    "id": "nvidia-geforce-910m",
+    "brand": "NVIDIA",
+    "name": "GeForce 910M",
+    "aliases": ["910M"],
+    "type": "mobile",
+    "release": "2015-03",
+    "architecture": "Kepler",
+    "vram": { "gb": 2, "type": "DDR3", "bus_bits": 64 },
+    "power_w": { "min": 33, "max": 33 },
+    "pcie": { "gen": 3, "lanes": 8 },
+    "fp32_tflops": 0.49,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 5, "at_max_power": 5 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-920m",
+    "brand": "NVIDIA",
+    "name": "GeForce 920M",
+    "aliases": ["920M"],
+    "type": "mobile",
+    "release": "2015-03",
+    "architecture": "Kepler",
+    "vram": { "gb": 2, "type": "DDR3", "bus_bits": 64 },
+    "power_w": { "min": 33, "max": 33 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 0.73,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 7, "at_max_power": 7 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-930m",
+    "brand": "NVIDIA",
+    "name": "GeForce 930M",
+    "aliases": ["930M"],
+    "type": "mobile",
+    "release": "2015-03",
+    "architecture": "Maxwell",
+    "vram": { "gb": 2, "type": "DDR3", "bus_bits": 64 },
+    "power_w": { "min": 29, "max": 29 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 0.71,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 8, "at_max_power": 8 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-940m",
+    "brand": "NVIDIA",
+    "name": "GeForce 940M",
+    "aliases": ["940M"],
+    "type": "mobile",
+    "release": "2015-03",
+    "architecture": "Maxwell",
+    "vram": { "gb": 2, "type": "DDR3", "bus_bits": 64 },
+    "power_w": { "min": 36, "max": 36 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 0.82,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 9, "at_max_power": 9 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-940mx",
+    "brand": "NVIDIA",
+    "name": "GeForce 940MX",
+    "aliases": ["940MX"],
+    "type": "mobile",
+    "release": "2016-01",
+    "architecture": "Maxwell",
+    "vram": { "gb": 2, "type": "DDR3", "bus_bits": 64 },
+    "power_w": { "min": 23, "max": 23 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 0.95,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 10, "at_max_power": 10 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gt-1030",
+    "brand": "NVIDIA",
+    "name": "GeForce GT 1030",
+    "aliases": ["GT 1030"],
+    "type": "desktop",
+    "release": "2017-05",
+    "architecture": "Pascal",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 64 },
+    "power_w": { "min": 30, "max": 30 },
+    "pcie": { "gen": 3, "lanes": 4 },
+    "fp32_tflops": 1.13,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 19, "at_max_power": 19 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gt-1030-ddr4",
+    "brand": "NVIDIA",
+    "name": "GeForce GT 1030 DDR4",
+    "aliases": ["GT 1030 DDR4"],
+    "type": "desktop",
+    "release": "2018-03",
+    "architecture": "Pascal",
+    "vram": { "gb": 2, "type": "DDR4", "bus_bits": 64 },
+    "power_w": { "min": 20, "max": 20 },
+    "pcie": { "gen": 3, "lanes": 4 },
+    "fp32_tflops": 1.06,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 12, "at_max_power": 12 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-950",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 950",
+    "aliases": ["GTX 950"],
+    "type": "desktop",
+    "release": "2015-08",
+    "architecture": "Maxwell",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 90, "max": 90 },
+    "fp32_tflops": 1.82,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 27, "at_max_power": 27 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-950-low-power",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 950 Low Power",
+    "aliases": ["GTX 950 Low Power"],
+    "type": "desktop",
+    "release": "2016-03",
+    "architecture": "Maxwell",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 75, "max": 75 },
+    "fp32_tflops": 1.83,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 27, "at_max_power": 27 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-950m",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 950M",
+    "aliases": ["GTX 950M"],
+    "type": "mobile",
+    "release": "2015-03",
+    "architecture": "Maxwell",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 1.17,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 18, "at_max_power": 18 } },
+    "score_meta": { "method": "estimated" },
+    "power_w": { "min": 55, "max": 55 }
+  },
+  {
+    "id": "nvidia-geforce-gtx-960",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 960",
+    "aliases": ["GTX 960"],
+    "type": "desktop",
+    "release": "2015-01",
+    "architecture": "Maxwell",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 120, "max": 120 },
+    "fp32_tflops": 2.41,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 33, "at_max_power": 33 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-960m",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 960M",
+    "aliases": ["GTX 960M"],
+    "type": "mobile",
+    "release": "2015-03",
+    "architecture": "Maxwell",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 65, "max": 65 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 1.4,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 20, "at_max_power": 20 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-965m",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 965M",
+    "aliases": ["GTX 965M"],
+    "type": "mobile",
+    "release": "2015-01",
+    "architecture": "Maxwell",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 60, "max": 60 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 1.93,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 25, "at_max_power": 25 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-970",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 970",
+    "aliases": ["GTX 970"],
+    "type": "desktop",
+    "release": "2014-09",
+    "architecture": "Maxwell",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 148, "max": 148 },
+    "fp32_tflops": 3.92,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 46, "at_max_power": 46 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-970m",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 970M",
+    "aliases": ["GTX 970M"],
+    "type": "mobile",
+    "release": "2014-10",
+    "architecture": "Maxwell",
+    "vram": { "gb": 6, "type": "GDDR5", "bus_bits": 192 },
+    "power_w": { "min": 75, "max": 75 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 2.37,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 29, "at_max_power": 29 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-980",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 980",
+    "aliases": ["GTX 980"],
+    "type": "desktop",
+    "release": "2014-09",
+    "architecture": "Maxwell",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 165, "max": 165 },
+    "fp32_tflops": 4.98,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 54, "at_max_power": 54 } },
+    "score_meta": { "method": "estimated" },
+    "pcie": { "gen": 3, "lanes": 16 }
+  },
+  {
+    "id": "nvidia-geforce-gtx-980-ti",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 980 Ti",
+    "aliases": ["GTX 980 Ti"],
+    "type": "desktop",
+    "release": "2015-06",
+    "architecture": "Maxwell",
+    "vram": { "gb": 6, "type": "GDDR5", "bus_bits": 384 },
+    "power_w": { "min": 250, "max": 250 },
+    "fp32_tflops": 6.06,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 62, "at_max_power": 62 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-980m",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 980M",
+    "aliases": ["GTX 980M"],
+    "type": "mobile",
+    "release": "2014-10",
+    "architecture": "Maxwell",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 100, "max": 100 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 3.19,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 36, "at_max_power": 36 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1050",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1050",
+    "aliases": ["GTX 1050"],
+    "type": "desktop",
+    "release": "2016-10",
+    "architecture": "Pascal",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 75, "max": 75 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 1.86,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 27, "at_max_power": 27 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1050-laptop",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1050 Laptop",
+    "aliases": ["GTX 1050 Laptop", "GTX 1050 Laptop GPU", "GTX 1050 Mobile"],
+    "type": "mobile",
+    "release": "2017-01",
+    "architecture": "Pascal",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 53, "max": 53 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 1.91,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 25, "at_max_power": 25 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1050-ti",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1050 Ti",
+    "aliases": ["GTX 1050 Ti"],
+    "type": "desktop",
+    "release": "2016-10",
+    "architecture": "Pascal",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 75, "max": 75 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 2.14,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 30, "at_max_power": 30 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1050-ti-laptop",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1050 Ti Laptop",
+    "aliases": ["GTX 1050 Ti Laptop", "GTX 1050 Ti Laptop GPU", "GTX 1050 Ti Mobile"],
+    "type": "mobile",
+    "release": "2017-01",
+    "architecture": "Pascal",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 64, "max": 64 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 2.49,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 30, "at_max_power": 30 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1060-3-gb",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1060 3 GB",
+    "aliases": ["GTX 1060 3 GB"],
+    "type": "desktop",
+    "release": "2016-08",
+    "architecture": "Pascal",
+    "vram": { "gb": 3, "type": "GDDR5", "bus_bits": 192 },
+    "power_w": { "min": 120, "max": 120 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 3.94,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 46, "at_max_power": 46 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1060-6-gb",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1060 6 GB",
+    "aliases": ["GTX 1060 6 GB"],
+    "type": "desktop",
+    "release": "2016-07",
+    "architecture": "Pascal",
+    "vram": { "gb": 6, "type": "GDDR5", "bus_bits": 192 },
+    "power_w": { "min": 120, "max": 120 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 4.38,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 49, "at_max_power": 49 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1060-6-gb-gddr5x",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1060 6 GB GDDR5X",
+    "aliases": ["GTX 1060 6 GB GDDR5X"],
+    "type": "desktop",
+    "release": "2018-10",
+    "architecture": "Pascal",
+    "vram": { "gb": 6, "type": "GDDR5X", "bus_bits": 192 },
+    "power_w": { "min": 120, "max": 120 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 4.38,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 49, "at_max_power": 49 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1060-laptop",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1060 Laptop",
+    "aliases": ["GTX 1060 Laptop", "GTX 1060 Laptop GPU", "GTX 1060 Mobile"],
+    "type": "mobile",
+    "release": "2016-08",
+    "architecture": "Pascal",
+    "vram": { "gb": 6, "type": "GDDR5", "bus_bits": 192 },
+    "power_w": { "min": 80, "max": 80 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 4.28,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 44, "at_max_power": 44 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1060-max-q-laptop",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1060 Max-Q Laptop",
+    "aliases": ["GTX 1060 Max-Q Laptop", "GTX 1060 Max-Q Laptop GPU", "GTX 1060 Max-Q Mobile"],
+    "type": "mobile",
+    "release": "2017-05",
+    "architecture": "Pascal",
+    "vram": { "gb": 6, "type": "GDDR5", "bus_bits": 192 },
+    "power_w": { "min": 80, "max": 80 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 3.79,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 40, "at_max_power": 40 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1070",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1070",
+    "aliases": ["GTX 1070"],
+    "type": "desktop",
+    "release": "2016-06",
+    "architecture": "Pascal",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 150, "max": 150 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 6.46,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 64, "at_max_power": 64 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1070-gddr5x",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1070 GDDR5X",
+    "aliases": ["GTX 1070 GDDR5X"],
+    "type": "desktop",
+    "release": "2018-12",
+    "architecture": "Pascal",
+    "vram": { "gb": 8, "type": "GDDR5X", "bus_bits": 256 },
+    "power_w": { "min": 150, "max": 150 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 6.46,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 64, "at_max_power": 64 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1070-laptop",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1070 Laptop",
+    "aliases": ["GTX 1070 Laptop", "GTX 1070 Laptop GPU", "GTX 1070 Mobile"],
+    "type": "mobile",
+    "release": "2016-08",
+    "architecture": "Pascal",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 115, "max": 115 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 6.74,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 60, "at_max_power": 60 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1070-max-q-laptop",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1070 Max-Q Laptop",
+    "aliases": ["GTX 1070 Max-Q Laptop", "GTX 1070 Max-Q Laptop GPU", "GTX 1070 Max-Q Mobile"],
+    "type": "mobile",
+    "release": "2017-05",
+    "architecture": "Pascal",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 80, "max": 90 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 5.65,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 50, "at_max_power": 53 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1070-ti",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1070 Ti",
+    "aliases": ["GTX 1070 Ti"],
+    "type": "desktop",
+    "release": "2017-11",
+    "architecture": "Pascal",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 180, "max": 180 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 8.19,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 76, "at_max_power": 76 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1080",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1080",
+    "aliases": ["GTX 1080"],
+    "type": "desktop",
+    "release": "2016-05",
+    "architecture": "Pascal",
+    "vram": { "gb": 8, "type": "GDDR5X", "bus_bits": 256 },
+    "power_w": { "min": 180, "max": 180 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 8.87,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 81, "at_max_power": 81 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1080-laptop",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1080 Laptop",
+    "aliases": ["GTX 1080 Laptop", "GTX 1080 Laptop GPU", "GTX 1080 Mobile"],
+    "type": "mobile",
+    "release": "2016-08",
+    "architecture": "Pascal",
+    "vram": { "gb": 8, "type": "GDDR5X", "bus_bits": 256 },
+    "power_w": { "min": 150, "max": 150 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 8.87,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 72, "at_max_power": 72 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1080-max-q-laptop",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1080 Max-Q Laptop",
+    "aliases": ["GTX 1080 Max-Q Laptop", "GTX 1080 Max-Q Laptop GPU", "GTX 1080 Max-Q Mobile"],
+    "type": "mobile",
+    "release": "2017-05",
+    "architecture": "Pascal",
+    "vram": { "gb": 8, "type": "GDDR5X", "bus_bits": 256 },
+    "power_w": { "min": 90, "max": 110 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 7.52,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 58, "at_max_power": 65 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-1080-ti",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX 1080 Ti",
+    "aliases": ["GTX 1080 Ti"],
+    "type": "desktop",
+    "release": "2017-03",
+    "architecture": "Pascal",
+    "vram": { "gb": 11, "type": "GDDR5X", "bus_bits": 352 },
+    "power_w": { "min": 250, "max": 250 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 11.34,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 96, "at_max_power": 96 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
     "id": "nvidia-geforce-gtx-1630",
     "brand": "NVIDIA",
     "name": "GeForce GTX 1630",
@@ -227,6 +906,214 @@
       "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1386772380"
     ],
     "scores": { "gaming": { "at_min_power": 47, "at_max_power": 47 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-gtx-titan-x",
+    "brand": "NVIDIA",
+    "name": "GeForce GTX TITAN X",
+    "aliases": ["GTX TITAN X"],
+    "type": "desktop",
+    "release": "2015-03",
+    "architecture": "Maxwell",
+    "vram": { "gb": 12, "type": "GDDR5", "bus_bits": 384 },
+    "power_w": { "min": 250, "max": 250 },
+    "fp32_tflops": 6.69,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 67, "at_max_power": 67 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx110",
+    "brand": "NVIDIA",
+    "name": "GeForce MX110",
+    "aliases": ["MX110"],
+    "type": "mobile",
+    "release": "2017-11",
+    "architecture": "Maxwell",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 64 },
+    "power_w": { "min": 30, "max": 30 },
+    "pcie": { "gen": 3, "lanes": 4 },
+    "fp32_tflops": 0.51,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 10, "at_max_power": 10 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx130",
+    "brand": "NVIDIA",
+    "name": "GeForce MX130",
+    "aliases": ["MX130"],
+    "type": "mobile",
+    "release": "2017-11",
+    "architecture": "Maxwell",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 64 },
+    "power_w": { "min": 30, "max": 30 },
+    "pcie": { "gen": 3, "lanes": 4 },
+    "fp32_tflops": 0.95,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 15, "at_max_power": 15 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx150",
+    "brand": "NVIDIA",
+    "name": "GeForce MX150",
+    "aliases": ["MX150"],
+    "type": "mobile",
+    "release": "2017-05",
+    "architecture": "Pascal",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 64 },
+    "power_w": { "min": 10, "max": 10 },
+    "pcie": { "gen": 3, "lanes": 4 },
+    "fp32_tflops": 0.8,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 13, "at_max_power": 13 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx230",
+    "brand": "NVIDIA",
+    "name": "GeForce MX230",
+    "aliases": ["MX230"],
+    "type": "mobile",
+    "release": "2019-02",
+    "architecture": "Pascal",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 64 },
+    "power_w": { "min": 10, "max": 10 },
+    "pcie": { "gen": 3, "lanes": 4 },
+    "fp32_tflops": 0.81,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 14, "at_max_power": 14 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx250",
+    "brand": "NVIDIA",
+    "name": "GeForce MX250",
+    "aliases": ["MX250"],
+    "type": "mobile",
+    "release": "2019-02",
+    "architecture": "Pascal",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 64 },
+    "power_w": { "min": 10, "max": 10 },
+    "pcie": { "gen": 3, "lanes": 4 },
+    "fp32_tflops": 0.8,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 13, "at_max_power": 13 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx330",
+    "brand": "NVIDIA",
+    "name": "GeForce MX330",
+    "aliases": ["MX330"],
+    "type": "mobile",
+    "release": "2020-02",
+    "architecture": "Pascal",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 64 },
+    "power_w": { "min": 10, "max": 30 },
+    "pcie": { "gen": 3, "lanes": 4 },
+    "fp32_tflops": 1.22,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 10, "at_max_power": 18 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx350",
+    "brand": "NVIDIA",
+    "name": "GeForce MX350",
+    "aliases": ["MX350"],
+    "type": "mobile",
+    "release": "2020-02",
+    "architecture": "Pascal",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 64 },
+    "power_w": { "min": 15, "max": 25 },
+    "pcie": { "gen": 3, "lanes": 4 },
+    "fp32_tflops": 1.88,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 18, "at_max_power": 24 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx450",
+    "brand": "NVIDIA",
+    "name": "GeForce MX450",
+    "aliases": ["MX450"],
+    "type": "mobile",
+    "release": "2020-08",
+    "architecture": "Turing",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 64 },
+    "power_w": { "min": 10, "max": 30 },
+    "pcie": { "gen": 4, "lanes": 4 },
+    "fp32_tflops": 2.82,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 17, "at_max_power": 31 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx550",
+    "brand": "NVIDIA",
+    "name": "GeForce MX550",
+    "aliases": ["MX550"],
+    "type": "mobile",
+    "release": "2022-03",
+    "architecture": "Turing",
+    "vram": { "gb": 4, "type": "GDDR6", "bus_bits": 64 },
+    "power_w": { "min": 15, "max": 30 },
+    "pcie": { "gen": 4, "lanes": 4 },
+    "fp32_tflops": 2.7,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 24, "at_max_power": 35 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-geforce-mx570",
+    "brand": "NVIDIA",
+    "name": "GeForce MX570",
+    "aliases": ["MX570"],
+    "type": "mobile",
+    "release": "2022-03",
+    "architecture": "Ampere",
+    "vram": { "gb": 4, "type": "GDDR6", "bus_bits": 64 },
+    "power_w": { "min": 15, "max": 45 },
+    "pcie": { "gen": 4, "lanes": 4 },
+    "fp32_tflops": 4.73,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 21, "at_max_power": 38 } },
     "score_meta": { "method": "estimated" }
   },
   {
@@ -1560,6 +2447,44 @@
       "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1386772380"
     ],
     "scores": { "gaming": { "at_min_power": 137, "at_max_power": 137 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-titan-x-pascal",
+    "brand": "NVIDIA",
+    "name": "TITAN X Pascal",
+    "aliases": [],
+    "type": "desktop",
+    "release": "2016-08",
+    "architecture": "Pascal",
+    "vram": { "gb": 12, "type": "GDDR5X", "bus_bits": 384 },
+    "power_w": { "min": 250, "max": 250 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 10.97,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 93, "at_max_power": 93 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "nvidia-titan-xp",
+    "brand": "NVIDIA",
+    "name": "TITAN Xp",
+    "aliases": [],
+    "type": "desktop",
+    "release": "2017-04",
+    "architecture": "Pascal",
+    "vram": { "gb": 12, "type": "GDDR5X", "bus_bits": 384 },
+    "power_w": { "min": 250, "max": 250 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 12.15,
+    "features": { "ray_tracing": false, "upscaling": [], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Nvidia_graphics_processing_units&oldid=1389131939"
+    ],
+    "scores": { "gaming": { "at_min_power": 100, "at_max_power": 100 } },
     "score_meta": { "method": "estimated" }
   }
 ]

@@ -69,7 +69,9 @@ export function ramSpeedFactor(cpu: CPU, mts: number): number {
 /** Generación PCIe máxima que ofrece la CPU para la GPU. */
 export function cpuPcieGen(cpu: CPU): number {
   switch (cpu.socket) {
-    case "AM4": return /Cezanne/.test(cpu.architecture) ? 3 : 4;
+    // AM4: PCIe 4.0 solo en Ryzen 3000/5000 sin gráficos (Matisse, Vermeer); el resto 3.0.
+    case "AM4": return /Matisse|Vermeer/.test(cpu.architecture) ? 4 : 3;
+    case "LGA1151": return 3;
     case "LGA1200": return 4;
     case "AM5":
     case "LGA1700":
@@ -90,7 +92,8 @@ export function defaultBuild(cpu: CPU): BuildMock {
   };
 }
 
-export const ramTypeFor = (cpu: CPU): "DDR4" | "DDR5" => (cpu.socket === "AM4" || cpu.socket === "LGA1200" ? "DDR4" : "DDR5");
+const DDR4_SOCKETS = new Set(["AM4", "LGA1151", "LGA1200"]);
+export const ramTypeFor = (cpu: CPU): "DDR4" | "DDR5" => (cpu.socket && DDR4_SOCKETS.has(cpu.socket) ? "DDR4" : "DDR5");
 
 /** Pérdida por usar una GPU de pocas líneas PCIe en una ranura de generación anterior. */
 function pcieFactor(gpu: GPU, slotGen: number): number {

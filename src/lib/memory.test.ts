@@ -40,3 +40,16 @@ test("la memoria por defecto no altera los índices; más rápida los sube, más
   assert.ok(100 - slow.single! < 100 - slow.multi!, "el multi-core es más sensible que el single-core");
   assert.ok(slow.multi! >= 90 && fast.multi! <= 106, "efecto acotado");
 });
+
+test("generaciones 2015-2020 de laptop: memoria de su época, no DDR5", () => {
+  const cases: [string, string][] = [
+    ["Broadwell", "DDR3-1600"], ["Skylake", "DDR4-2133"], ["Kaby Lake Refresh", "DDR4-2400"], ["Whiskey Lake", "DDR4-2666"],
+    ["Coffee Lake Refresh", "DDR4-2666"], ["Comet Lake", "DDR4-2666"], ["Ice Lake", "DDR4-3200"],
+    ["Zen (Raven Ridge)", "DDR4-2400"], ["Zen+ (Picasso)", "DDR4-2400"], ["Excavator (Stoney Ridge)", "DDR4-1866"],
+  ];
+  for (const [arch, def] of cases) {
+    const m = laptopMemory(cpu(arch));
+    assert.equal(memoryLabel(m.default), def, arch);
+    assert.ok(m.options.every((o) => !o.type.includes("DDR5")), arch);
+  }
+});
