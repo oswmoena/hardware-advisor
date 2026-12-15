@@ -11,6 +11,9 @@ const CPU_IPC = [
   [/Zen 3/, 0.9],
   [/Zen 2/, 0.8],
   [/Zen\+/, 0.7],
+  [/^Zen \(/, 0.65], // Zen 1 (Summit Ridge, Raven Ridge, Dalí)
+  [/Excavator/, 0.43],
+  [/Puma/, 0.38],
   [/Arrow Lake|Lunar Lake/, 1.07],
   [/Raptor Lake/, 1.02],
   [/Alder Lake-N|Twin Lake|Gracemont/, 0.7],
@@ -19,6 +22,8 @@ const CPU_IPC = [
   [/Rocket Lake|Tiger Lake/, 0.88],
   [/Ice Lake/, 0.86],
   [/Coffee Lake|Comet Lake/, 0.72], // núcleo Skylake
+  [/Skylake|Kaby Lake|Whiskey Lake|Amber Lake/, 0.72], // mismo núcleo Skylake
+  [/Broadwell/, 0.68],
 ];
 // Núcleos de eficiencia / compactos: IPC y frecuencia relativa al núcleo P.
 const E_CORES = [
@@ -75,7 +80,19 @@ const GPU_ARCH = [
   [/Alchemist/, 0.82],
   [/Turing/, 1.45], // sus TFLOPS no están inflados por dual-issue como en Ampere
   [/RDNA 1/, 1.4],
+  // 2015-2018, calibradas contra la escala del sitio (GTX 1650 Super ≈ GTX 1060 6 GB).
+  [/Pascal/, 1.25],
+  [/Maxwell/, 1.27],
+  [/Kepler/, 1.0],
+  [/Vega 20/, 1.09], // Radeon VII
+  [/GCN 5/, 0.85],
+  [/GCN 4/, 0.96],
+  [/GCN 3/, 0.9],
+  [/GCN 2/, 1.05],
+  [/GCN 1/, 1.0],
 ];
+/** VRAM DDR3/DDR4 en vez de GDDR (GT 1030 DDR4, 930M): el ancho de banda la limita. */
+const DDR_VRAM_FACTOR = 0.55;
 /** Turing con GDDR5 (GTX 1650/1660 originales) queda limitada por el ancho de banda. */
 const GDDR5_TURING_FACTOR = 0.8;
 const EXPONENT = 0.7; // el rendimiento no escala linealmente con los TFLOPS
@@ -85,7 +102,8 @@ const POWER_EXPONENT = 0.55; // rendimiento ~ potencia^0.55 dentro del rango de 
 const gpuRaw = (gpu) => {
   const k = pick(GPU_ARCH, gpu.architecture, null);
   if (k === null || !gpu.fp32_tflops) return null;
-  const memory = /Turing/.test(gpu.architecture) && gpu.vram?.type === "GDDR5" ? GDDR5_TURING_FACTOR : 1;
+  const memory = /Turing/.test(gpu.architecture) && gpu.vram?.type === "GDDR5" ? GDDR5_TURING_FACTOR
+    : /^DDR/.test(gpu.vram?.type ?? "") ? DDR_VRAM_FACTOR : 1;
   return gpu.fp32_tflops * k * memory;
 };
 

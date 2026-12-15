@@ -14,7 +14,12 @@ import * as cheerio from "cheerio";
 const PAGES = [
   // CPUs
   "List of AMD Ryzen processors",
+  "List of AMD accelerated processing units",
+  "Broadwell (microarchitecture)",
+  "Skylake (microarchitecture)",
+  "Kaby Lake",
   "Coffee Lake",
+  "Whiskey Lake",
   "Comet Lake",
   "Ice Lake (microprocessor)",
   "Tiger Lake",

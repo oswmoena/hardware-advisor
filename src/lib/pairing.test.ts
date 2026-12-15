@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import type { CPU, GPU } from "./data-types.ts";
 import type { ProfilesConfig } from "./scoring.ts";
-import { buildWarnings, defaultBuild, laptopCombo, pairGpu, ramSpeedFactor, rankGpus, suggestLaptopGpu, type BuildMock } from "./pairing.ts";
+import { buildWarnings, cpuPcieGen, defaultBuild, laptopCombo, pairGpu, ramSpeedFactor, ramTypeFor, rankGpus, suggestLaptopGpu, type BuildMock } from "./pairing.ts";
 
 test("sugerencia de GPU de laptop: la común más equilibrada; ninguna en CPUs de bajo consumo", () => {
   const common = (n: string, max: number) =>
@@ -143,4 +143,14 @@ test("las CPUs X3D dependen menos de la velocidad de la RAM y el efecto está ac
   assert.ok(ramSpeedFactor(cpu(), 1000) >= 0.85);
   assert.ok(ramSpeedFactor(cpu({ socket: "AM5" }), 9000) <= 1.08);
   assert.equal(ramSpeedFactor(cpu({ socket: "AM5" }), 6000), 1);
+});
+
+test("plataformas 2015-2018: LGA1151 y AM4 usan DDR4 y PCIe 3.0, salvo Ryzen 3000/5000 sin gráficos", () => {
+  const skylake = cpu({ socket: "LGA1151", architecture: "Skylake" });
+  assert.equal(ramTypeFor(skylake), "DDR4");
+  assert.equal(cpuPcieGen(skylake), 3);
+  assert.equal(defaultBuild(skylake).ramMts, 3200);
+  assert.equal(cpuPcieGen(cpu({ socket: "AM4", architecture: "Zen (Summit Ridge)" })), 3);
+  assert.equal(cpuPcieGen(cpu({ socket: "AM4", architecture: "Zen 2 (Renoir)" })), 3);
+  assert.equal(cpuPcieGen(cpu({ socket: "AM4", architecture: "Zen 3 (Vermeer)" })), 4);
 });

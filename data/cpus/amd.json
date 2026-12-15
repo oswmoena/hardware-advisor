@@ -37,6 +37,1355 @@
     "score_meta": { "method": "estimated" }
   },
   {
+    "id": "amd-a4-3350b",
+    "brand": "AMD",
+    "name": "A4-3350B",
+    "aliases": ["A4 3350B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-05",
+    "architecture": "Puma+ (Carrizo-L)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2, "boost": 2.4 },
+    "power_w": { "base": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 17, "multi": 7 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a4-4350b",
+    "brand": "AMD",
+    "name": "A4-4350B",
+    "aliases": ["A4 4350B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2018",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.5, "boost": 2.9 },
+    "power_w": { "base": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 23, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a4-5350b",
+    "brand": "AMD",
+    "name": "A4-5350B",
+    "aliases": ["A4 5350B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2020",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3, "boost": 3.6 },
+    "power_w": { "base": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 29, "multi": 6 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a4-7210",
+    "brand": "AMD",
+    "name": "A4-7210",
+    "aliases": ["A4 7210"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-05",
+    "architecture": "Puma+ (Carrizo-L)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 1.8, "boost": 2.2 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 16, "multi": 6 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a4-9120",
+    "brand": "AMD",
+    "name": "A4-9120",
+    "aliases": ["A4 9120"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2017",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.2, "boost": 2.5 },
+    "power_w": { "base": 10, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 20, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a4-9120c",
+    "brand": "AMD",
+    "name": "A4-9120C",
+    "aliases": ["A4 9120C"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2019-01",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 1.6, "boost": 2.4 },
+    "power_w": { "base": 6 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 19, "multi": 3 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a4-9125",
+    "brand": "AMD",
+    "name": "A4-9125",
+    "aliases": ["A4 9125"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2018",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.3, "boost": 2.6 },
+    "power_w": { "base": 10, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 21, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-7310",
+    "brand": "AMD",
+    "name": "A6-7310",
+    "aliases": ["A6 7310"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-05",
+    "architecture": "Puma+ (Carrizo-L)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2, "boost": 2.4 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 17, "multi": 6 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-7350b",
+    "brand": "AMD",
+    "name": "A6-7350B",
+    "aliases": ["A6 7350B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2018",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3, "boost": 3.6 },
+    "power_w": { "base": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 29, "multi": 6 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-8350b",
+    "brand": "AMD",
+    "name": "A6-8350B",
+    "aliases": ["A6 8350B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2020",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3.1, "boost": 3.7 },
+    "power_w": { "base": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 30, "multi": 6 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-8500b",
+    "brand": "AMD",
+    "name": "A6-8500B",
+    "aliases": ["A6 8500B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-06",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 1.6, "boost": 3 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 24, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-8500p",
+    "brand": "AMD",
+    "name": "A6-8500P",
+    "aliases": ["A6 8500P"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-06",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 1.6, "boost": 3 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 24, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-8530b",
+    "brand": "AMD",
+    "name": "A6-8530B",
+    "aliases": ["A6 8530B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.3, "boost": 3.2 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 5 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-8570",
+    "brand": "AMD",
+    "name": "A6-8570",
+    "aliases": ["A6 8570"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.8 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 32, "multi": 9 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-8570e",
+    "brand": "AMD",
+    "name": "A6-8570E",
+    "aliases": ["A6 8570E"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3, "boost": 3.4 },
+    "power_w": { "base": 35 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 29, "multi": 8 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9200",
+    "brand": "AMD",
+    "name": "A6-9200",
+    "aliases": ["A6 9200"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-11",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2, "boost": 2.8 },
+    "power_w": { "base": 10 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 22, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9200e",
+    "brand": "AMD",
+    "name": "A6-9200e",
+    "aliases": ["A6 9200e"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-11",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 1.8, "boost": 2.7 },
+    "power_w": { "base": 6 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 22, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9210",
+    "brand": "AMD",
+    "name": "A6-9210",
+    "aliases": ["A6 9210"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.4, "boost": 2.8 },
+    "power_w": { "base": 10, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 22, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9220",
+    "brand": "AMD",
+    "name": "A6-9220",
+    "aliases": ["A6 9220"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2017",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.5, "boost": 2.9 },
+    "power_w": { "base": 10, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 23, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9220c",
+    "brand": "AMD",
+    "name": "A6-9220C",
+    "aliases": ["A6 9220C"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2019-01",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 1.8, "boost": 2.7 },
+    "power_w": { "base": 6 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 22, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9225",
+    "brand": "AMD",
+    "name": "A6-9225",
+    "aliases": ["A6 9225"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2018",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.6, "boost": 3 },
+    "power_w": { "base": 10, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 24, "multi": 4 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9400",
+    "brand": "AMD",
+    "name": "A6-9400",
+    "aliases": ["A6 9400"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2019-03",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3.4, "boost": 3.7 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 31, "multi": 8 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9500",
+    "brand": "AMD",
+    "name": "A6-9500",
+    "aliases": ["A6 9500"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-09",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.8 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 32, "multi": 9 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9500b",
+    "brand": "AMD",
+    "name": "A6-9500B",
+    "aliases": ["A6 9500B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.3, "boost": 3.2 },
+    "power_w": { "base": 12, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 5 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9500e",
+    "brand": "AMD",
+    "name": "A6-9500E",
+    "aliases": ["A6 9500E"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-09",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3, "boost": 3.4 },
+    "power_w": { "base": 35 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 29, "multi": 8 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a6-9550",
+    "brand": "AMD",
+    "name": "A6-9550",
+    "aliases": ["A6 9550"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-07",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3.8, "boost": 4 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 34, "multi": 9 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a8-7410",
+    "brand": "AMD",
+    "name": "A8-7410",
+    "aliases": ["A8 7410"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-05",
+    "architecture": "Puma+ (Carrizo-L)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.2, "boost": 2.5 },
+    "power_w": { "base": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 18, "multi": 7 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a8-8600b",
+    "brand": "AMD",
+    "name": "A8-8600B",
+    "aliases": ["A8 8600B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-06",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 1.6, "boost": 3 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 24, "multi": 9 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a8-8600p",
+    "brand": "AMD",
+    "name": "A8-8600P",
+    "aliases": ["A8 8600P"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-06",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 1.6, "boost": 3 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 24, "multi": 9 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a8-9600",
+    "brand": "AMD",
+    "name": "A8-9600",
+    "aliases": ["A8 9600"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-09",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.1, "boost": 3.4 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 29, "multi": 15 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a8-9600b",
+    "brand": "AMD",
+    "name": "A8-9600B",
+    "aliases": ["A8 9600B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.4, "boost": 3.3 },
+    "power_w": { "base": 12, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a8-9630b",
+    "brand": "AMD",
+    "name": "A8-9630B",
+    "aliases": ["A8 9630B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.6, "boost": 3.3 },
+    "power_w": { "base": 25, "max": 45 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 11 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a9-9400",
+    "brand": "AMD",
+    "name": "A9-9400",
+    "aliases": ["A9 9400"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-11",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.4, "boost": 3.2 },
+    "power_w": { "base": 10 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 5 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a9-9410",
+    "brand": "AMD",
+    "name": "A9-9410",
+    "aliases": ["A9 9410"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2.9, "boost": 3.5 },
+    "power_w": { "base": 10, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 28, "multi": 5 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a9-9420",
+    "brand": "AMD",
+    "name": "A9-9420",
+    "aliases": ["A9 9420"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2017",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3, "boost": 3.6 },
+    "power_w": { "base": 10, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 29, "multi": 5 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a9-9425",
+    "brand": "AMD",
+    "name": "A9-9425",
+    "aliases": ["A9 9425"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2018",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3.1, "boost": 3.7 },
+    "power_w": { "base": 10, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 30, "multi": 5 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a9-9430",
+    "brand": "AMD",
+    "name": "A9-9430",
+    "aliases": ["A9 9430"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2017",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 3.2, "boost": 3.5 },
+    "power_w": { "base": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 28, "multi": 6 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-8700b",
+    "brand": "AMD",
+    "name": "A10-8700B",
+    "aliases": ["A10 8700B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-06",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 1.8, "boost": 3.2 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-8700p",
+    "brand": "AMD",
+    "name": "A10-8700P",
+    "aliases": ["A10 8700P"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-06",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 1.8, "boost": 3.2 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-8730b",
+    "brand": "AMD",
+    "name": "A10-8730B",
+    "aliases": ["A10 8730B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.4, "boost": 3.3 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-8770",
+    "brand": "AMD",
+    "name": "A10-8770",
+    "aliases": ["A10 8770"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.8 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 32, "multi": 17 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-8770e",
+    "brand": "AMD",
+    "name": "A10-8770E",
+    "aliases": ["A10 8770E"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.8, "boost": 3.5 },
+    "power_w": { "base": 35 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 30, "multi": 16 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-8780p",
+    "brand": "AMD",
+    "name": "A10-8780P",
+    "aliases": ["A10 8780P"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-12",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2, "boost": 3.3 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-9600p",
+    "brand": "AMD",
+    "name": "A10-9600P",
+    "aliases": ["A10 9600P"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.4, "boost": 3.3 },
+    "power_w": { "base": 12, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-9620p",
+    "brand": "AMD",
+    "name": "A10-9620P",
+    "aliases": ["A10 9620P"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2017",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.5, "boost": 3.4 },
+    "power_w": { "base": 12, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 27, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-9630p",
+    "brand": "AMD",
+    "name": "A10-9630P",
+    "aliases": ["A10 9630P"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.6, "boost": 3.3 },
+    "power_w": { "base": 25, "max": 45 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 26, "multi": 11 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-9700",
+    "brand": "AMD",
+    "name": "A10-9700",
+    "aliases": ["A10 9700"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-09",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.8 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 32, "multi": 17 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-9700b",
+    "brand": "AMD",
+    "name": "A10-9700B",
+    "aliases": ["A10 9700B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.5, "boost": 3.4 },
+    "power_w": { "base": 12, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 27, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-9700e",
+    "brand": "AMD",
+    "name": "A10-9700E",
+    "aliases": ["A10 9700E"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-09",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3, "boost": 3.5 },
+    "power_w": { "base": 35 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 30, "multi": 16 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a10-9730b",
+    "brand": "AMD",
+    "name": "A10-9730B",
+    "aliases": ["A10 9730B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.8, "boost": 3.5 },
+    "power_w": { "base": 25, "max": 45 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 28, "multi": 12 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-8800b",
+    "brand": "AMD",
+    "name": "A12-8800B",
+    "aliases": ["A12 8800B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-06",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.1, "boost": 3.4 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 27, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-8830b",
+    "brand": "AMD",
+    "name": "A12-8830B",
+    "aliases": ["A12 8830B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.5, "boost": 3.4 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 27, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-8870",
+    "brand": "AMD",
+    "name": "A12-8870",
+    "aliases": ["A12 8870"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.7, "boost": 4.2 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 35, "multi": 19 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-8870e",
+    "brand": "AMD",
+    "name": "A12-8870E",
+    "aliases": ["A12 8870E"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.9, "boost": 3.8 },
+    "power_w": { "base": 35 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 32, "multi": 17 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-9700p",
+    "brand": "AMD",
+    "name": "A12-9700P",
+    "aliases": ["A12 9700P"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.5, "boost": 3.4 },
+    "power_w": { "base": 12, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 27, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-9730p",
+    "brand": "AMD",
+    "name": "A12-9730P",
+    "aliases": ["A12 9730P"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.8, "boost": 3.5 },
+    "power_w": { "base": 25, "max": 45 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 28, "multi": 12 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-9800",
+    "brand": "AMD",
+    "name": "A12-9800",
+    "aliases": ["A12 9800"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-09",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.8, "boost": 4.2 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 35, "multi": 19 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-9800b",
+    "brand": "AMD",
+    "name": "A12-9800B",
+    "aliases": ["A12 9800B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.7, "boost": 3.6 },
+    "power_w": { "base": 12, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 29, "multi": 11 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-9800e",
+    "brand": "AMD",
+    "name": "A12-9800E",
+    "aliases": ["A12 9800E"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2016-09",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.1, "boost": 3.8 },
+    "power_w": { "base": 35 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 32, "multi": 17 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-a12-9830b",
+    "brand": "AMD",
+    "name": "A12-9830B",
+    "aliases": ["A12 9830B"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-10",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3, "boost": 3.7 },
+    "power_w": { "base": 25, "max": 45 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 30, "multi": 13 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-athlon-x4-940",
+    "brand": "AMD",
+    "name": "Athlon X4 940",
+    "aliases": [],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-07",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.2, "boost": 3.6 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 30, "multi": 16 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-athlon-x4-950",
+    "brand": "AMD",
+    "name": "Athlon X4 950",
+    "aliases": [],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-07",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.8 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 32, "multi": 17 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-athlon-x4-970",
+    "brand": "AMD",
+    "name": "Athlon X4 970",
+    "aliases": [],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-07",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.8, "boost": 4 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 34, "multi": 18 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-e1-7010",
+    "brand": "AMD",
+    "name": "E1-7010",
+    "aliases": ["E1 7010"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-05",
+    "architecture": "Puma+ (Carrizo-L)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 1.5 },
+    "power_w": { "base": 10 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 13, "multi": 2 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-e2-7110",
+    "brand": "AMD",
+    "name": "E2-7110",
+    "aliases": ["E2 7110"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-05",
+    "architecture": "Puma+ (Carrizo-L)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 1.8 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 16, "multi": 6 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-e2-9000",
+    "brand": "AMD",
+    "name": "E2-9000",
+    "aliases": ["E2 9000"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 1.8, "boost": 2.2 },
+    "power_w": { "base": 10 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 18, "multi": 3 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-e2-9000e",
+    "brand": "AMD",
+    "name": "E2-9000e",
+    "aliases": ["E2 9000e"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-11",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 1.5, "boost": 2 },
+    "power_w": { "base": 6 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 16, "multi": 3 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-e2-9010",
+    "brand": "AMD",
+    "name": "E2-9010",
+    "aliases": ["E2 9010"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Stoney Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 2 },
+    "clocks_ghz": { "base": 2, "boost": 2.2 },
+    "power_w": { "base": 10, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 18, "multi": 3 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-fx-8800p",
+    "brand": "AMD",
+    "name": "FX-8800P",
+    "aliases": [],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2015-06",
+    "architecture": "Excavator (Carrizo)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.1, "boost": 3.4 },
+    "power_w": { "base": 12, "max": 35 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 27, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-fx-9800p-a12-9720p",
+    "brand": "AMD",
+    "name": "FX-9800P A12-9720P",
+    "aliases": [],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.7, "boost": 3.6 },
+    "power_w": { "base": 12, "max": 15 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 29, "multi": 11 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-fx-9830p",
+    "brand": "AMD",
+    "name": "FX-9830P",
+    "aliases": [],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2016-06",
+    "architecture": "Excavator (Bristol Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3, "boost": 3.7 },
+    "power_w": { "base": 25, "max": 45 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_processors_with_3D_graphics&oldid=1391370039"
+    ],
+    "scores": { "single": 30, "multi": 13 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
     "id": "amd-ryzen-3-30",
     "brand": "AMD",
     "name": "Ryzen 3 30",
@@ -113,6 +1462,196 @@
     "score_meta": { "method": "estimated" }
   },
   {
+    "id": "amd-ryzen-3-1200",
+    "brand": "AMD",
+    "name": "Ryzen 3 1200",
+    "aliases": ["R3 1200"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-07",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.1, "boost": 3.45 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 44, "multi": 23 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-1200-af",
+    "brand": "AMD",
+    "name": "Ryzen 3 1200 (AF)",
+    "aliases": ["R3 1200 (AF)"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2020-04",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.1, "boost": 3.4 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 47, "multi": 25 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-1200-pro",
+    "brand": "AMD",
+    "name": "Ryzen 3 1200 PRO",
+    "aliases": ["R3 1200 PRO"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-06",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.1, "boost": 3.45 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 44, "multi": 23 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-1300-pro",
+    "brand": "AMD",
+    "name": "Ryzen 3 1300 PRO",
+    "aliases": ["R3 1300 PRO"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-06",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.9 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 50, "multi": 27 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-1300x",
+    "brand": "AMD",
+    "name": "Ryzen 3 1300X",
+    "aliases": ["R3 1300X"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-07",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.9 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 50, "multi": 27 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-2200g",
+    "brand": "AMD",
+    "name": "Ryzen 3 2200G",
+    "aliases": ["R3 2200G"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-02",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.7 },
+    "power_w": { "base": 46, "max": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 47, "multi": 25 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-2200ge",
+    "brand": "AMD",
+    "name": "Ryzen 3 2200GE",
+    "aliases": ["R3 2200GE"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-04",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.2, "boost": 3.6 },
+    "power_w": { "base": 35 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 46, "multi": 24 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-2200u",
+    "brand": "AMD",
+    "name": "Ryzen 3 2200U",
+    "aliases": ["R3 2200U"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2018-01",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.5, "boost": 3.4 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 41, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-2300u",
+    "brand": "AMD",
+    "name": "Ryzen 3 2300U",
+    "aliases": ["R3 2300U"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2018-01",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2, "boost": 3.4 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 41, "multi": 15 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-2300x",
+    "brand": "AMD",
+    "name": "Ryzen 3 2300X",
+    "aliases": ["R3 2300X"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-09",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.5, "boost": 4 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 55, "multi": 29 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
     "id": "amd-ryzen-3-3100",
     "brand": "AMD",
     "name": "Ryzen 3 3100",
@@ -167,6 +1706,63 @@
       "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1386451693"
     ],
     "scores": { "single": 52, "multi": 28 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-3200u",
+    "brand": "AMD",
+    "name": "Ryzen 3 3200U",
+    "aliases": ["R3 3200U"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2019-01",
+    "architecture": "Zen (Dalí)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.6, "boost": 3.5 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 42, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-3250c",
+    "brand": "AMD",
+    "name": "Ryzen 3 3250C",
+    "aliases": ["R3 3250C"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2020-09",
+    "architecture": "Zen (Dalí)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.6, "boost": 3.5 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 42, "multi": 10 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-3-3250u",
+    "brand": "AMD",
+    "name": "Ryzen 3 3250U",
+    "aliases": ["R3 3250U"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2020-01",
+    "architecture": "Zen (Dalí)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 2.6, "boost": 3.5 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 42, "multi": 10 },
     "score_meta": { "method": "estimated" }
   },
   {
@@ -607,6 +2203,25 @@
     "score_meta": { "method": "estimated" }
   },
   {
+    "id": "amd-ryzen-3-pro-2100ge",
+    "brand": "AMD",
+    "name": "Ryzen 3 PRO 2100GE",
+    "aliases": ["R3 PRO 2100GE"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2019",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 2, "efficiency": 0, "threads": 4 },
+    "clocks_ghz": { "base": 3.2 },
+    "power_w": { "base": 35 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 51, "multi": 17 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
     "id": "amd-ryzen-3-pro-3200g",
     "brand": "AMD",
     "name": "Ryzen 3 PRO 3200G",
@@ -836,6 +2451,291 @@
       "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1386451693"
     ],
     "scores": { "single": 93, "multi": 91 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-1400",
+    "brand": "AMD",
+    "name": "Ryzen 5 1400",
+    "aliases": ["R5 1400"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-04",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 3.2, "boost": 3.45 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 44, "multi": 29 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-1500-pro",
+    "brand": "AMD",
+    "name": "Ryzen 5 1500 PRO",
+    "aliases": ["R5 1500 PRO"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-06",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.9 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 50, "multi": 33 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-1500x",
+    "brand": "AMD",
+    "name": "Ryzen 5 1500X",
+    "aliases": ["R5 1500X"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-04",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 3.5, "boost": 3.9 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 50, "multi": 33 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-1600",
+    "brand": "AMD",
+    "name": "Ryzen 5 1600",
+    "aliases": ["R5 1600"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-04",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 6, "efficiency": 0, "threads": 12 },
+    "clocks_ghz": { "base": 3.2, "boost": 3.7 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 47, "multi": 47 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-1600-af",
+    "brand": "AMD",
+    "name": "Ryzen 5 1600 (AF)",
+    "aliases": ["R5 1600 (AF)"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2019-10",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 6, "efficiency": 0, "threads": 12 },
+    "clocks_ghz": { "base": 3.2, "boost": 3.6 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 49, "multi": 49 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-1600-pro",
+    "brand": "AMD",
+    "name": "Ryzen 5 1600 PRO",
+    "aliases": ["R5 1600 PRO"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-06",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 6, "efficiency": 0, "threads": 12 },
+    "clocks_ghz": { "base": 3.2, "boost": 3.7 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 47, "multi": 47 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-1600x",
+    "brand": "AMD",
+    "name": "Ryzen 5 1600X",
+    "aliases": ["R5 1600X"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-04",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 6, "efficiency": 0, "threads": 12 },
+    "clocks_ghz": { "base": 3.6, "boost": 4.1 },
+    "power_w": { "base": 95 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 52, "multi": 55 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-2400g",
+    "brand": "AMD",
+    "name": "Ryzen 5 2400G",
+    "aliases": ["R5 2400G"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-02",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 3.6, "boost": 3.9 },
+    "power_w": { "base": 46, "max": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 50, "multi": 33 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-2400ge",
+    "brand": "AMD",
+    "name": "Ryzen 5 2400GE",
+    "aliases": ["R5 2400GE"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-04",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 3.2, "boost": 3.8 },
+    "power_w": { "base": 35 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 48, "multi": 32 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-2500u",
+    "brand": "AMD",
+    "name": "Ryzen 5 2500U",
+    "aliases": ["R5 2500U"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2017-10",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 2, "boost": 3.6 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 44, "multi": 20 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-2500x",
+    "brand": "AMD",
+    "name": "Ryzen 5 2500X",
+    "aliases": ["R5 2500X"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-09",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 3.6, "boost": 4 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 55, "multi": 37 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-2600",
+    "brand": "AMD",
+    "name": "Ryzen 5 2600",
+    "aliases": ["R5 2600"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-04",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 6, "efficiency": 0, "threads": 12 },
+    "clocks_ghz": { "base": 3.4, "boost": 3.9 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 54, "multi": 54 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-2600e",
+    "brand": "AMD",
+    "name": "Ryzen 5 2600E",
+    "aliases": ["R5 2600E"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-09",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 6, "efficiency": 0, "threads": 12 },
+    "clocks_ghz": { "base": 3.1, "boost": 4 },
+    "power_w": { "base": 45 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 55, "multi": 55 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-2600h",
+    "brand": "AMD",
+    "name": "Ryzen 5 2600H",
+    "aliases": ["R5 2600H"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2018-09",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 3.2, "boost": 3.6 },
+    "power_w": { "base": 35, "max": 54 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 44, "multi": 26 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-5-2600x",
+    "brand": "AMD",
+    "name": "Ryzen 5 2600X",
+    "aliases": ["R5 2600X"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-04",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 6, "efficiency": 0, "threads": 12 },
+    "clocks_ghz": { "base": 3.6, "boost": 4.2 },
+    "power_w": { "base": 95 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 58, "multi": 60 },
     "score_meta": { "method": "estimated" }
   },
   {
@@ -2655,6 +4555,196 @@
       "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1386451693"
     ],
     "scores": { "single": 95, "multi": 123 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-1700",
+    "brand": "AMD",
+    "name": "Ryzen 7 1700",
+    "aliases": ["R7 1700"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-03",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 8, "efficiency": 0, "threads": 16 },
+    "clocks_ghz": { "base": 3, "boost": 3.75 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 48, "multi": 64 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-1700-pro",
+    "brand": "AMD",
+    "name": "Ryzen 7 1700 PRO",
+    "aliases": ["R7 1700 PRO"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-06",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 8, "efficiency": 0, "threads": 16 },
+    "clocks_ghz": { "base": 3, "boost": 3.75 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 48, "multi": 64 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-1700x",
+    "brand": "AMD",
+    "name": "Ryzen 7 1700X",
+    "aliases": ["R7 1700X"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-03",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 8, "efficiency": 0, "threads": 16 },
+    "clocks_ghz": { "base": 3.4, "boost": 3.9 },
+    "power_w": { "base": 95 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 50, "multi": 69 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-1700x-pro",
+    "brand": "AMD",
+    "name": "Ryzen 7 1700X PRO",
+    "aliases": ["R7 1700X PRO"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-06",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 8, "efficiency": 0, "threads": 16 },
+    "clocks_ghz": { "base": 3.4, "boost": 3.9 },
+    "power_w": { "base": 95 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 50, "multi": 69 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-1800x",
+    "brand": "AMD",
+    "name": "Ryzen 7 1800X",
+    "aliases": ["R7 1800X"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2017-03",
+    "architecture": "Zen (Summit Ridge)",
+    "cores": { "performance": 8, "efficiency": 0, "threads": 16 },
+    "clocks_ghz": { "base": 3.6, "boost": 4.1 },
+    "power_w": { "base": 95 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 52, "multi": 73 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-2700",
+    "brand": "AMD",
+    "name": "Ryzen 7 2700",
+    "aliases": ["R7 2700"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-04",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 8, "efficiency": 0, "threads": 16 },
+    "clocks_ghz": { "base": 3.2, "boost": 4.1 },
+    "power_w": { "base": 65 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 56, "multi": 75 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-2700e",
+    "brand": "AMD",
+    "name": "Ryzen 7 2700E",
+    "aliases": ["R7 2700E"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-09",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 8, "efficiency": 0, "threads": 16 },
+    "clocks_ghz": { "base": 2.8, "boost": 4 },
+    "power_w": { "base": 45 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 55, "multi": 73 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-2700u",
+    "brand": "AMD",
+    "name": "Ryzen 7 2700U",
+    "aliases": ["R7 2700U"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2017-10",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 2.2, "boost": 3.8 },
+    "power_w": { "base": 12, "max": 25 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 46, "multi": 21 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-2700x",
+    "brand": "AMD",
+    "name": "Ryzen 7 2700X",
+    "aliases": ["R7 2700X"],
+    "platform": "desktop",
+    "isa": "x86",
+    "release": "2018-04",
+    "architecture": "Zen+ (Pinnacle Ridge)",
+    "cores": { "performance": 8, "efficiency": 0, "threads": 16 },
+    "clocks_ghz": { "base": 3.7, "boost": 4.3 },
+    "power_w": { "base": 105 },
+    "socket": "AM4",
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 59, "multi": 82 },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-ryzen-7-2800h",
+    "brand": "AMD",
+    "name": "Ryzen 7 2800H",
+    "aliases": ["R7 2800H"],
+    "platform": "mobile",
+    "isa": "x86",
+    "release": "2018-09",
+    "architecture": "Zen (Raven Ridge)",
+    "cores": { "performance": 4, "efficiency": 0, "threads": 8 },
+    "clocks_ghz": { "base": 3.3, "boost": 3.8 },
+    "power_w": { "base": 35, "max": 54 },
+    "socket": null,
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_Ryzen_processors&oldid=1390791964"
+    ],
+    "scores": { "single": 46, "multi": 27 },
     "score_meta": { "method": "estimated" }
   },
   {

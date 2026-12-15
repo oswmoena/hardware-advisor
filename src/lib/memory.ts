@@ -3,7 +3,7 @@
 import type { CPU } from "./data-types.ts";
 
 export interface MemoryOption {
-  type: "DDR4" | "DDR5" | "LPDDR4X" | "LPDDR5" | "LPDDR5X";
+  type: "DDR3" | "LPDDR3" | "DDR4" | "LPDDR4X" | "DDR5" | "LPDDR5" | "LPDDR5X";
   mts: number;
 }
 export interface LaptopMemory {
@@ -45,6 +45,15 @@ const GENERATIONS: [RegExp, string[], string, boolean][] = [
   [/Phoenix|Hawk Point/, ["DDR5-4800", "DDR5-5600", "LPDDR5X-7500"], "DDR5-5600", false],
   [/Zen 3\+|Rembrandt/, ["DDR5-4800", "LPDDR5-6400"], "DDR5-4800", false],
   [/Zen 2|Zen 3/, ["DDR4-2666", "DDR4-3200", "LPDDR4X-4266"], "DDR4-3200", false],
+  [/Ice Lake/, ["DDR4-3200", "LPDDR4X-3733"], "DDR4-3200", false],
+  [/Comet Lake/, ["DDR4-2666", "DDR4-2933", "LPDDR3-2133", "LPDDR4X-2933"], "DDR4-2666", false],
+  [/Coffee Lake|Whiskey Lake/, ["DDR4-2400", "DDR4-2666", "LPDDR3-2133"], "DDR4-2666", false],
+  [/Kaby Lake|Amber Lake/, ["DDR3-1600", "LPDDR3-1866", "DDR4-2133", "DDR4-2400"], "DDR4-2400", false],
+  [/Skylake/, ["DDR3-1600", "LPDDR3-1866", "DDR4-2133"], "DDR4-2133", false],
+  [/Broadwell/, ["DDR3-1600", "LPDDR3-1866"], "DDR3-1600", false],
+  [/^Zen \(|Zen\+/, ["DDR4-2400", "DDR4-2666"], "DDR4-2400", false],
+  [/Excavator/, ["DDR3-1600", "DDR4-1866", "DDR4-2133"], "DDR4-1866", false],
+  [/Puma/, ["DDR3-1600"], "DDR3-1600", false],
 ];
 const FALLBACK: LaptopMemory = {
   options: ["DDR4-3200", "DDR5-4800", "DDR5-5600"].map(opt), default: opt("DDR5-4800"), soldered: false, capacities: LAPTOP_RAM_GB,

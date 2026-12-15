@@ -57,3 +57,22 @@ test("GPU de laptop: menor potencia mínima → menor índice a potencia mínima
   assert.ok(r.at_min_power < r.at_max_power);
   assert.ok(r.at_max_power < 100, "una GPU de laptop rinde menos que la misma en escritorio");
 });
+
+test("generaciones 2015-2018: CPUs antiguas se reconocen y quedan por debajo de las nuevas", () => {
+  const at = (architecture, boost = 4.2) => estimateCpu({ ...refCpu, architecture, clocks_ghz: { boost } }, refCpu).single;
+  for (const a of ["Broadwell", "Skylake", "Kaby Lake", "Whiskey Lake", "Zen (Summit Ridge)", "Excavator (Bristol Ridge)", "Puma+ (Carrizo-L)"]) {
+    assert.ok(at(a) < at("Zen 2 (Matisse)"), a);
+  }
+  assert.ok(at("Zen (Summit Ridge)") < at("Zen+ (Pinnacle Ridge)"));
+  assert.ok(at("Excavator (Bristol Ridge)") < at("Zen (Summit Ridge)"));
+});
+
+test("GPUs 2015-2018: Pascal/Maxwell/GCN tienen factor y la VRAM DDR penaliza", () => {
+  const gpu = (architecture, fp32_tflops, type = "GDDR5") => estimateGpu({ type: "desktop", architecture, fp32_tflops, vram: { gb: 4, type } }, refGpu);
+  const gtx1060 = gpu("Pascal", 4.38).at_max_power;
+  const rx580 = gpu("GCN 4", 6.18).at_max_power;
+  assert.ok(gtx1060 > 40 && gtx1060 < 60, String(gtx1060));
+  assert.ok(Math.abs(rx580 - gtx1060) < 8, `${rx580} vs ${gtx1060}`);
+  assert.ok(gpu("Maxwell", 3.92).at_max_power < gtx1060);
+  assert.ok(gpu("Pascal", 1.1, "DDR4").at_max_power < gpu("Pascal", 1.1).at_max_power);
+});

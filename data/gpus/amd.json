@@ -15,6 +15,462 @@
     ]
   },
   {
+    "id": "amd-radeon-r7-350",
+    "brand": "AMD",
+    "name": "Radeon R7 350",
+    "aliases": ["R7 350"],
+    "type": "desktop",
+    "release": "2016-02",
+    "architecture": "GCN 1",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 75, "max": 75 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 0.95,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 14, "at_max_power": 14 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r7-360",
+    "brand": "AMD",
+    "name": "Radeon R7 360",
+    "aliases": ["R7 360"],
+    "type": "desktop",
+    "release": "2015-06",
+    "architecture": "GCN 2",
+    "vram": { "gb": 2, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 100, "max": 100 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 1.61,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 22, "at_max_power": 22 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r7-370",
+    "brand": "AMD",
+    "name": "Radeon R7 370",
+    "aliases": ["R7 370"],
+    "type": "desktop",
+    "release": "2015-06",
+    "architecture": "GCN 1",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 110, "max": 110 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 2,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 24, "at_max_power": 24 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r9-370x",
+    "brand": "AMD",
+    "name": "Radeon R9 370X",
+    "aliases": ["R9 370X"],
+    "type": "desktop",
+    "release": "2015-08",
+    "architecture": "GCN 1",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 185, "max": 185 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 2.56,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 29, "at_max_power": 29 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r9-380",
+    "brand": "AMD",
+    "name": "Radeon R9 380",
+    "aliases": ["R9 380"],
+    "type": "desktop",
+    "release": "2015-06",
+    "architecture": "GCN 3",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 190, "max": 190 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 3.48,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 33, "at_max_power": 33 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r9-380x",
+    "brand": "AMD",
+    "name": "Radeon R9 380X",
+    "aliases": ["R9 380X"],
+    "type": "desktop",
+    "release": "2015-11",
+    "architecture": "GCN 3",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 190, "max": 190 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 3.97,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 36, "at_max_power": 36 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r9-390",
+    "brand": "AMD",
+    "name": "Radeon R9 390",
+    "aliases": ["R9 390"],
+    "type": "desktop",
+    "release": "2015-06",
+    "architecture": "GCN 2",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 512 },
+    "power_w": { "min": 275, "max": 275 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 5.12,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 49, "at_max_power": 49 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r9-390x",
+    "brand": "AMD",
+    "name": "Radeon R9 390X",
+    "aliases": ["R9 390X"],
+    "type": "desktop",
+    "release": "2015-06",
+    "architecture": "GCN 2",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 512 },
+    "power_w": { "min": 275, "max": 275 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 5.91,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 54, "at_max_power": 54 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r9-fury",
+    "brand": "AMD",
+    "name": "Radeon R9 Fury",
+    "aliases": ["R9 Fury"],
+    "type": "desktop",
+    "release": "2015-07",
+    "architecture": "GCN 3",
+    "vram": { "gb": 4, "type": "HBM", "bus_bits": 4096 },
+    "power_w": { "min": 275, "max": 275 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 7.17,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 55, "at_max_power": 55 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r9-fury-x",
+    "brand": "AMD",
+    "name": "Radeon R9 Fury X",
+    "aliases": ["R9 Fury X"],
+    "type": "desktop",
+    "release": "2015-06",
+    "architecture": "GCN 3",
+    "vram": { "gb": 4, "type": "HBM", "bus_bits": 4096 },
+    "power_w": { "min": 275, "max": 275 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 8.6,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 63, "at_max_power": 63 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-r9-nano",
+    "brand": "AMD",
+    "name": "Radeon R9 Nano",
+    "aliases": ["R9 Nano"],
+    "type": "desktop",
+    "release": "2015-08",
+    "architecture": "GCN 3",
+    "vram": { "gb": 4, "type": "HBM", "bus_bits": 4096 },
+    "power_w": { "min": 175, "max": 175 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 8.19,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 61, "at_max_power": 61 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-460",
+    "brand": "AMD",
+    "name": "Radeon RX 460",
+    "aliases": ["RX 460"],
+    "type": "desktop",
+    "release": "2016-08",
+    "architecture": "GCN 4",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 75, "max": 75 },
+    "pcie": { "gen": 3, "lanes": 8 },
+    "fp32_tflops": 2.15,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 25, "at_max_power": 25 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-470",
+    "brand": "AMD",
+    "name": "Radeon RX 470",
+    "aliases": ["RX 470"],
+    "type": "desktop",
+    "release": "2016-08",
+    "architecture": "GCN 4",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 120, "max": 120 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 4.94,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 44, "at_max_power": 44 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-480",
+    "brand": "AMD",
+    "name": "Radeon RX 480",
+    "aliases": ["RX 480"],
+    "type": "desktop",
+    "release": "2016-06",
+    "architecture": "GCN 4",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 150, "max": 150 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 5.83,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 50, "at_max_power": 50 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-550",
+    "brand": "AMD",
+    "name": "Radeon RX 550",
+    "aliases": ["RX 550"],
+    "type": "desktop",
+    "release": "2017-04",
+    "architecture": "GCN 4",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 50, "max": 50 },
+    "pcie": { "gen": 3, "lanes": 8 },
+    "fp32_tflops": 1.21,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 17, "at_max_power": 17 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-550-640sp",
+    "brand": "AMD",
+    "name": "Radeon RX 550 640SP",
+    "aliases": ["RX 550 640SP"],
+    "type": "desktop",
+    "release": "2017-04",
+    "architecture": "GCN 4",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 60, "max": 60 },
+    "pcie": { "gen": 3, "lanes": 8 },
+    "fp32_tflops": 1.37,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 18, "at_max_power": 18 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-550x",
+    "brand": "AMD",
+    "name": "Radeon RX 550X",
+    "aliases": ["RX 550X"],
+    "type": "desktop",
+    "release": "2018-04",
+    "architecture": "GCN 4",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 50, "max": 50 },
+    "pcie": { "gen": 3, "lanes": 8 },
+    "fp32_tflops": 1.32,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 18, "at_max_power": 18 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-560",
+    "brand": "AMD",
+    "name": "Radeon RX 560",
+    "aliases": ["RX 560"],
+    "type": "desktop",
+    "release": "2017-04",
+    "architecture": "GCN 4",
+    "vram": { "gb": 4, "type": "GDDR5", "bus_bits": 128 },
+    "power_w": { "min": 80, "max": 80 },
+    "pcie": { "gen": 3, "lanes": 8 },
+    "fp32_tflops": 2.61,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 28, "at_max_power": 28 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-560-xt",
+    "brand": "AMD",
+    "name": "Radeon RX 560 XT",
+    "aliases": ["RX 560 XT"],
+    "type": "desktop",
+    "release": "2019-03",
+    "architecture": "GCN 4",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 150, "max": 150 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 3.85,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 37, "at_max_power": 37 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-570",
+    "brand": "AMD",
+    "name": "Radeon RX 570",
+    "aliases": ["RX 570"],
+    "type": "desktop",
+    "release": "2017-04",
+    "architecture": "GCN 4",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 150, "max": 150 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 5.1,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 45, "at_max_power": 45 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-580",
+    "brand": "AMD",
+    "name": "Radeon RX 580",
+    "aliases": ["RX 580"],
+    "type": "desktop",
+    "release": "2017-04",
+    "architecture": "GCN 4",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 185, "max": 185 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 6.18,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 52, "at_max_power": 52 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-580-2048sp",
+    "brand": "AMD",
+    "name": "Radeon RX 580 2048SP",
+    "aliases": ["RX 580 2048SP"],
+    "type": "desktop",
+    "release": "2018-10",
+    "architecture": "GCN 4",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 150, "max": 150 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 5.1,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 45, "at_max_power": 45 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-590",
+    "brand": "AMD",
+    "name": "Radeon RX 590",
+    "aliases": ["RX 590"],
+    "type": "desktop",
+    "release": "2018-11",
+    "architecture": "GCN 4",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 225, "max": 225 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 7.12,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 57, "at_max_power": 57 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-590-gme",
+    "brand": "AMD",
+    "name": "Radeon RX 590 GME",
+    "aliases": ["RX 590 GME"],
+    "type": "desktop",
+    "release": "2020-03",
+    "architecture": "GCN 4",
+    "vram": { "gb": 8, "type": "GDDR5", "bus_bits": 256 },
+    "power_w": { "min": 175, "max": 175 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 6.36,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 53, "at_max_power": 53 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
     "id": "amd-radeon-rx-5300",
     "brand": "AMD",
     "name": "Radeon RX 5300",
@@ -1227,6 +1683,82 @@
       "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1385626444"
     ],
     "scores": { "gaming": { "at_min_power": 199, "at_max_power": 199 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-vega-56",
+    "brand": "AMD",
+    "name": "Radeon RX Vega 56",
+    "aliases": ["RX Vega 56"],
+    "type": "desktop",
+    "release": "2017-08",
+    "architecture": "GCN 5",
+    "vram": { "gb": 8, "type": "HBM2", "bus_bits": 2048 },
+    "power_w": { "min": 210, "max": 210 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 10.54,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 69, "at_max_power": 69 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-vega-64",
+    "brand": "AMD",
+    "name": "Radeon RX Vega 64",
+    "aliases": ["RX Vega 64"],
+    "type": "desktop",
+    "release": "2017-08",
+    "architecture": "GCN 5",
+    "vram": { "gb": 8, "type": "HBM2", "bus_bits": 2048 },
+    "power_w": { "min": 295, "max": 295 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 12.67,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 79, "at_max_power": 79 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-rx-vega-64-liquid",
+    "brand": "AMD",
+    "name": "Radeon RX Vega 64 Liquid",
+    "aliases": ["RX Vega 64 Liquid"],
+    "type": "desktop",
+    "release": "2017-08",
+    "architecture": "GCN 5",
+    "vram": { "gb": 8, "type": "HBM2", "bus_bits": 2048 },
+    "power_w": { "min": 345, "max": 345 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 13.74,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 84, "at_max_power": 84 } },
+    "score_meta": { "method": "estimated" }
+  },
+  {
+    "id": "amd-radeon-vii",
+    "brand": "AMD",
+    "name": "Radeon VII",
+    "aliases": ["VII"],
+    "type": "desktop",
+    "release": "2019-02",
+    "architecture": "GCN 5 (Vega 20)",
+    "vram": { "gb": 16, "type": "HBM2", "bus_bits": 4096 },
+    "power_w": { "min": 300, "max": 300 },
+    "pcie": { "gen": 3, "lanes": 16 },
+    "fp32_tflops": 13.82,
+    "features": { "ray_tracing": false, "upscaling": ["FSR"], "frame_generation": false },
+    "spec_sources": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_AMD_graphics_processing_units&oldid=1390148462"
+    ],
+    "scores": { "gaming": { "at_min_power": 100, "at_max_power": 100 } },
     "score_meta": { "method": "estimated" }
   }
 ]
